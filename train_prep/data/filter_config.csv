@@ -1,0 +1,24 @@
+tissue,top,path
+adipose,75000,1
+adrenal gland,150000,1
+bladder,25000,1
+blood,50000,2
+bone marrow,25000,2
+brain,50000,2
+breast,25000,2
+eye,25000,2
+gut,15000,1
+heart,50000,2
+kidney,20000,1
+liver,0,2
+lung,20000,2
+ovary,0,2
+pancreas,0,1
+placenta,0,2
+skeletal muscle,0,2
+skin,25000,2
+spleen,0,2
+stomach,0,1
+testis,0,1
+thymus,25000,1
+lymph node,0,1
